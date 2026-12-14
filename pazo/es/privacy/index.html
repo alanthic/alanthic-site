@@ -22,7 +22,7 @@
 <main>
 <a class="eyebrow" href="/pazo/es/">Pazo Run</a>
 <h1>Política de privacidad</h1>
-<p class="meta">Última actualización: 16 de noviembre de 2026</p>
+<p class="meta">Última actualización: 14 de diciembre de 2026</p>
 <p class="lead">Pazo Run ("Pazo") es publicada por Alanthic LLC, Houston, Texas. Esta política explica qué guarda Pazo, para qué y qué puedes hacer al respecto. Preguntas: <a href="mailto:support@alanthic.co">support@alanthic.co</a>.</p>
 <h2>Qué guarda Pazo</h2>
 <table>
@@ -36,6 +36,7 @@
 <tr><td data-label="Dato">La ruta de las carreras que grabas con tu teléfono (puntos GPS del recorrido)</td><td data-label="De dónde viene">El GPS de tu teléfono, solo mientras grabas una carrera</td><td data-label="Para qué">Para mostrarte la carrera en un mapa. Solo tú puedes verla</td></tr>
 <tr><td data-label="Dato">Tu reloj vinculado: modelo, versión de la app y un secreto que solo conoce tu reloj (guardamos solo su hash)</td><td data-label="De dónde viene">Tu reloj Garmin, al vincularlo</td><td data-label="Para qué">Para enviar tus entrenos al reloj</td></tr>
 <tr><td data-label="Dato">El estado de tu suscripción y un historial anónimo de compras</td><td data-label="De dónde viene">Apple o Google, a través de RevenueCat</td><td data-label="Para qué">Para saber si tu suscripción está activa</td></tr>
+<tr><td data-label="Dato">Un token de notificaciones de tu teléfono (un código aleatorio de Apple o Google que nos deja enviarle notificaciones a ese teléfono), si es Android o iPhone, y cuándo se abrió la app por última vez</td><td data-label="De dónde viene">Tu teléfono, solo después de que permitas las notificaciones y mientras los avisos de carreras estén encendidos</td><td data-label="Para qué">Para avisarte cuando llegue una carrera desde Garmin Connect</td></tr>
 </tbody>
 </table>
 <p>Pazo lee Health Connect y Apple Health; nunca escribe en ellos. Cuando grabas una carrera con tu teléfono, Pazo usa tu ubicación solo mientras grabas, para medir distancia y ritmo y para guardar la ruta en tu cuenta y mostrártela en un mapa. Solo tú puedes ver tus rutas; nunca se comparten, se venden ni se usan para publicidad. Puedes quitar el mapa de cualquier carrera, y las rutas se borran con la carrera o con tu cuenta. Pazo no recoge tus contactos ni nada de otras apps. Pazo no tiene publicidad ni rastreo publicitario.</p>
@@ -50,6 +51,7 @@
 <li><strong>RevenueCat</strong> administra las suscripciones. Recibe el ID de tu cuenta de Pazo y tus compras en Apple o Google, nunca tus datos de salud.</li>
 <li><strong>Apple y Google</strong> cobran. Nunca vemos los datos de tu tarjeta.</li>
 <li><strong>Sentry</strong> recibe reportes técnicos de fallos, sin tus datos de salud, tu ubicación ni tus datos personales. Nunca recibe datos de Garmin.</li>
+<li><strong>Expo</strong> (servicio de notificaciones, Estados Unidos), <strong>Apple</strong> (Apple Push Notification service) y <strong>Google</strong> (Firebase Cloud Messaging) entregan las notificaciones de Pazo en tu teléfono. Reciben el token de tu teléfono y el texto del aviso: solo el nombre del entreno (por ejemplo "Listo: Fondo largo") o "Carrera guardada", nunca tu distancia, tiempo, ritmo, pulso, ubicación ni nada más de la carrera.</li>
 <li><strong>Garmin</strong>: tus entrenos llegan a tu reloj por la app Garmin Connect de tu teléfono, bajo los términos de Garmin. Un archivo de entreno puede incluir sus ritmos objetivo y tu guía de pulso (por ejemplo "FC &lt; 145"). Si conectas Garmin Connect, Garmin le envía a Pazo tus carreras (mira "Garmin Connect" arriba); cuando desconectas o borras tu cuenta, Pazo le pide a Garmin que retire su acceso.</li>
 </ul>
 <p>Los datos viajan cifrados (HTTPS). El acceso a tus datos está limitado a tu propia cuenta.</p>
@@ -60,15 +62,19 @@
 <h2>Recordatorios</h2>
 <p>Los recordatorios de entreno se programan en tu teléfono. Nada de ellos se nos envía.</p>
 
+<h2>Avisos de carreras</h2>
+<p>Si permites las notificaciones, Pazo te avisa cuando llega una carrera desde Garmin Connect. Para eso guarda el token de notificaciones de tu teléfono (mira "Qué guarda Pazo"). El aviso solo dice el nombre del entreno o "Carrera guardada". Puedes apagarlo en Ajustes → Notificaciones, o apagar todas las notificaciones de Pazo en los ajustes del teléfono: Pazo borra entonces el token de ese teléfono de sus servidores. Cerrar sesión también lo borra.</p>
+
 <h2>Lo que puedes hacer</h2>
 <ul>
 <li>Quitar el acceso a Health Connect o Apple Health cuando quieras, en los ajustes del teléfono. Pazo deja de leer carreras nuevas.</li>
 <li>Desvincular tu reloj en Ajustes → Reloj, desconectar Garmin Connect en Ajustes → Garmin Connect, o terminar el vínculo de pareja en Ajustes → Pareja.</li>
+<li>Apagar los avisos de carreras en Ajustes → Notificaciones.</li>
 <li>Pedirnos una copia de tus datos, o una corrección, en <a href="mailto:support@alanthic.co">support@alanthic.co</a>.</li>
 </ul>
 
 <h2>Cuánto tiempo los guardamos</h2>
-<p>Hasta que borres la carrera o tu cuenta. Entonces todo lo de arriba se borra de una vez; el acceso de Garmin se borra apenas desconectas Garmin Connect. Lo que Apple, Google y RevenueCat guardan sobre tus compras sigue sus propias reglas.</p>
+<p>Hasta que borres la carrera o tu cuenta. Entonces todo lo de arriba se borra de una vez; el acceso de Garmin se borra apenas desconectas Garmin Connect. Los tokens de teléfonos que no abren Pazo en 270 días se borran solos. Lo que Apple, Google y RevenueCat guardan sobre tus compras sigue sus propias reglas.</p>
 
 <h2>Borrar tu cuenta</h2>
 <p>En la app: Ajustes → Cuenta → Borrar cuenta. O mira <a href="/pazo/es/delete-account/">cómo borrar tu cuenta</a> sin la app. Borrar la cuenta no cancela la suscripción: cancélala en los ajustes de App Store o Google Play.</p>

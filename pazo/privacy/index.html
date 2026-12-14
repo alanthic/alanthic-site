@@ -22,7 +22,7 @@
 <main>
 <a class="eyebrow" href="/pazo/">Pazo Run</a>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: November 16, 2026</p>
+<p class="meta">Last updated: December 14, 2026</p>
 <p class="lead">Pazo Run ("Pazo") is published by Alanthic LLC, Houston, Texas. This policy explains what Pazo stores, why, and what you can do about it. Questions: <a href="mailto:support@alanthic.co">support@alanthic.co</a>.</p>
 <h2>What Pazo stores</h2>
 <table>
@@ -36,6 +36,7 @@
 <tr><td data-label="Data">The route of runs you record with your phone (GPS points along the way)</td><td data-label="Where it comes from">Your phone's GPS, only while you record a run</td><td data-label="Why">To show the run on a map. Only you can see it</td></tr>
 <tr><td data-label="Data">Your watch pairing: watch model, app version and a secret only your watch knows (we keep only its hash)</td><td data-label="Where it comes from">Your Garmin watch, when you pair it</td><td data-label="Why">To send your workouts to the watch</td></tr>
 <tr><td data-label="Data">Your subscription status and an anonymous purchase history</td><td data-label="Where it comes from">Apple or Google, through RevenueCat</td><td data-label="Why">To know whether your subscription is active</td></tr>
+<tr><td data-label="Data">A push token for your phone (a random code from Apple or Google that lets us send notifications to this phone), whether it is an Android phone or an iPhone, and when the app last opened</td><td data-label="Where it comes from">Your phone, only after you allow notifications and keep run notices on</td><td data-label="Why">To tell you when a run from Garmin Connect arrives</td></tr>
 </tbody>
 </table>
 <p>Pazo reads Health Connect and Apple Health; it never writes to them. When you record a run with your phone, Pazo uses your location only while you record, to measure distance and pace and to save the route to your account so you can see it on a map. Only you can see your routes; they are never shared, sold or used for advertising. You can remove the map of any run, and routes are deleted with the run or your account. Pazo does not collect your contacts or anything from other apps. There is no advertising in Pazo and no ad tracking.</p>
@@ -50,6 +51,7 @@
 <li><strong>RevenueCat</strong> manages subscriptions. It receives your Pazo account ID and your purchases from Apple or Google, never your health data.</li>
 <li><strong>Apple and Google</strong> handle payment. We never see your card details.</li>
 <li><strong>Sentry</strong> receives technical crash reports, stripped of your health data, location and personal details. It never receives data from Garmin.</li>
+<li><strong>Expo</strong> (push service, United States), <strong>Apple</strong> (Apple Push Notification service) and <strong>Google</strong> (Firebase Cloud Messaging) deliver Pazo's notifications to your phone. They receive your phone's push token and the text of the notice: only the name of the workout (for example "Long run done") or "Run saved", never your distance, time, pace, heart rate, location or anything else from the run.</li>
 <li><strong>Garmin</strong>: your workouts reach your watch through the Garmin Connect app on your phone, under Garmin's own terms. A workout file can include its pace targets and your heart-rate guide (for example "HR &lt; 145"). If you connect Garmin Connect, Garmin sends Pazo your runs (see "Garmin Connect" above); when you disconnect or delete your account, Pazo asks Garmin to remove its access.</li>
 </ul>
 <p>Data travels encrypted (HTTPS). Access to your data is limited to your own account.</p>
@@ -60,15 +62,19 @@
 <h2>Reminders</h2>
 <p>Workout reminders are scheduled on your phone. Nothing about them is sent to us.</p>
 
+<h2>Run notices</h2>
+<p>If you allow notifications, Pazo tells you when a run from Garmin Connect arrives. For this, Pazo stores your phone's push token (see "What Pazo stores"). The notice says only the name of the workout or "Run saved". Turn it off in Settings → Notifications, or turn off all of Pazo's notifications in your phone's settings: Pazo then removes this phone's push token from its servers. Signing out also removes it.</p>
+
 <h2>Your choices</h2>
 <ul>
 <li>Turn off Health Connect or Apple Health access at any time in your phone's settings. Pazo then stops reading new runs.</li>
 <li>Unpair your watch in Settings → Watch, disconnect Garmin Connect in Settings → Garmin Connect, or end a partner link in Settings → Partner.</li>
+<li>Turn off run notices in Settings → Notifications.</li>
 <li>Ask us for a copy of your data, or for a correction, at <a href="mailto:support@alanthic.co">support@alanthic.co</a>.</li>
 </ul>
 
 <h2>How long we keep it</h2>
-<p>Until you delete the run or your account. Then everything above is deleted at once; Garmin's access is deleted as soon as you disconnect Garmin Connect. Records Apple, Google and RevenueCat keep about your purchases follow their own retention rules.</p>
+<p>Until you delete the run or your account. Then everything above is deleted at once; Garmin's access is deleted as soon as you disconnect Garmin Connect. Push tokens of phones that have not opened Pazo for 270 days are deleted on their own. Records Apple, Google and RevenueCat keep about your purchases follow their own retention rules.</p>
 
 <h2>Deleting your account</h2>
 <p>In the app: Settings → Account → Delete account. Or see <a href="/pazo/delete-account/">how to delete your account</a> without the app. Deleting your account does not cancel a subscription: cancel it in your App Store or Google Play settings.</p>
